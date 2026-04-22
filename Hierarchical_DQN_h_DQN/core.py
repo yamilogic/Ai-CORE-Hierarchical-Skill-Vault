@@ -1,5 +1,7 @@
 import numpy as np
 
+import utils.transport
+import utils.session
 def hdqn_meta_controller(state, goal_weights):
     # h-DQN: Meta-controller chooses a 'Goal' for the worker
     goal = np.tanh(np.dot(state, goal_weights))
